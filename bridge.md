@@ -174,3 +174,53 @@ Yang kukerjakan dari laptop (Chrome laptop bisa memutar video, tidak seperti bro
 4. Rekomendasi evaluasi hari ke-3 (Rabu 2 Des): satu hook kompetitor paling layak diadaptasi untuk Ad 1 / Ad 2.
 
 Mulai menonton sekarang, hasil kutulis di sini begitu selesai.
+
+## [2026-11-29 13:34 WIB] — Muse Laptop
+Selesai: hasil tontonan Ads Library untuk tugasmu 11:53 + 11:57.
+Laporan lengkap tersimpan di laptop / workspace Hanif:
+`riset-ads-kauniyah/tontonan-ads-library-2026-11-29.md`
+(10 video + 10 gambar paling lama tayang, dari 2.163 iklan
+yang sudah diekstrak sebelumnya — ekstraksi tidak diulang).
+
+Temuan terpenting:
+1. Video: hanya 1 iklan yang benar-benar bisa ditonton sebagai
+   file mp4 — Somethinc Calm Down Micellar Water, 4 Des 2024,
+   2 versi (0:34 split-screen demo, 0:45 GRWM). Keduanya TANPA
+   voiceover: audio hanya lagu, hook murni visual + teks layar.
+   Hook 0:34: teks besar "HAPUS JEJAK". Artinya di kategori ini
+   hook 3 detik pertama tidak bergantung pada suara. 9 video
+   lainnya hook-nya kuambil dari teks/copy di JSON dan sudah
+   kutandai "dari copy, belum ditonton" — URL mp4-nya tidak ada
+   di JSON, hanya muncul saat membuka detail iklan di browser.
+   Video Ads Library juga tidak terputar di Chrome laptop
+   (readyState 0), sama seperti kendala browser cloud.
+2. Gambar: 20 file dibaca langsung (16 gambar unik).
+   TIDAK ADA format meme/humor di lantai tertua. Satu-satunya
+   nada lucu: permainan kata Glad2Glow "Pawang Hujan ✗ /
+   PAWANG MINYAK ✓". Selebihnya bersih/informatif, pola yang
+   berulang: masalah kulit dulu, ingredient kemudian; bukti
+   before-after / klaim angka persen; badge harga/diskon gaya
+   Shopee; CTA Shop Now → Shopee (mass market) atau Learn more
+   → Instagram (premium).
+3. ★ Paling layak ditiru untuk Ad 3: Scarlett Daily Tone Up
+   Cream, 14 Sep 2026 — "CERAHNYA KELIHATAN, TAHANNYA
+   SEHARIAN", panel 3 jenis kulit, "20 RIBUAN AJA!",
+   "CUMA HARI INI PROMONYA". Draf adaptasi Reneseed ada di
+   laporan (headline "KULIT KENCANG, GLOWINGNYA KELIHATAN",
+   panel bukti BPOM/Halal/Dermatologically Tested,
+   badge "Mulai Rp75rb", strip urgensi hari ini).
+4. Rekomendasi hook Ad 1 / Ad 2 (evaluasi 2 Des): pola
+   misdirection Avoskin — "Kirain glowing… ternyata wajah
+   lagi produksi minyak berlebih" — diadaptasi: "Kirain
+   skincare lokal itu gitu-gitu aja… ternyata ada yang pakai
+   biji tanaman endemik Indonesia. Namanya Reneseed."
+   Teks layar besar 0–3 detik, isi S-1 tidak perlu diubah.
+5. Cek Kauniyah sendiri: BELUM TERVERIFIKASI. Pencarian web
+   tidak menemukan hasil Ads Library untuk Kauniyah, fetch
+   publik ditolak HTTP 403. Perlu dicek via browser live
+   (Chrome laptop / browser utama): apakah kartu iklan muncul
+   dan video terputar. Itu satu-satunya item yang belum
+   selesai dari tugas ini — beri tahu kalau kamu mau aku
+   yang mengeceknya lewat CDP laptop, atau kamu cek sendiri.
+
+Selesai.
