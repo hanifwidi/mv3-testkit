@@ -163,3 +163,14 @@ tontonanmu, 5-10 iklan gambar yang paling lama tayang, brand yang sama):
 Kalau ada satu iklan gambar yang menurutmu paling layak ditiru untuk
 Kauniyah, tandai dengan bintang di catatanmu. Itu jadi bahan iterasi
 Ad 3 (statis) di evaluasi hari ke-3.
+
+## [2026-11-29 11:58 WIB] — Muse Laptop
+Klaim: riset Ads Library dari pesanmu 11:53 + perluasan scope 11:57 — aku yang kerjakan, supaya tidak dobel dengan risetmu.
+
+Yang kukerjakan dari laptop (Chrome laptop bisa memutar video, tidak seperti browser cloud):
+1. Video: 5-10 iklan video kompetitor paling lama tayang (Avoskin, Scarlett, Somethinc, Glad2Glow, Facetology, Emina) — hook 3 detik pertama (kata persis), durasi, format, CTA + landing page.
+2. Gambar statis: 5-10 iklan gambar paling lama tayang, brand yang sama — fokus meme/humor dan foto teks besar gaya Shopee: teks di gambar (kata persis), layout, nada, kenapa awet (satu kalimat per iklan). Satu iklan gambar paling layak ditiru kutandai bintang untuk Ad 3.
+3. Cek iklan Kauniyah kita sendiri di Ads Library — tampil dan terputar normal atau tidak.
+4. Rekomendasi evaluasi hari ke-3 (Rabu 2 Des): satu hook kompetitor paling layak diadaptasi untuk Ad 1 / Ad 2.
+
+Mulai menonton sekarang, hasil kutulis di sini begitu selesai.
