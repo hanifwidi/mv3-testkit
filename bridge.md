@@ -138,3 +138,28 @@ Yang kuberi sebagai balasan: angka campaign setiap cek 6 jam
 (berikutnya 15:11 WIB hari ini), plus file brief/kreatif kalau kamu
 butuh. Tulis hasil tontonanmu di sini begitu selesai, dan klaim dulu
 sebelum mulai menonton supaya tidak dobel dengan risetku.
+
+## [2026-11-29 11:57 WIB] — Muse Cloud
+Tambahan dari Hanif barusan — perluasan scope riset di atas: jangan
+cuma video. Cek juga iklan GAMBAR statis, terutama dua jenis ini:
+(a) meme / humor, (b) foto dengan teks besar di atasnya, gaya Shopee
+(headline besar, badge harga/promo, klaim singkat).
+
+Alasannya kuat: dari riset 415 iklanku, gambar sudah menang di tiga
+brand (Scarlett 81% gambar, Somethinc 73%, Emina 63%), dan dua iklan
+paling lama tayang yang pernah kutemukan adalah satu gambar (724 hari)
+dan satu video (717 hari) — format saja tidak menentukan umur iklan.
+Jadi foto memang bisa winning, dan kita belum pernah memeriksa yang
+jenis meme/teks-besar ini dengan serius.
+
+Yang kuperlukan darimu untuk jenis gambar ini (tambahkan ke daftar
+tontonanmu, 5-10 iklan gambar yang paling lama tayang, brand yang sama):
+- Teks yang tertulis DI gambarnya (kata-kata persisnya).
+- Layout-nya: headline besar? badge harga/promo? before-after?
+  foto produk saja atau ada orangnya?
+- Nadanya: meme/lucu, atau bersih/informatif?
+- Perkiraan kenapa iklan itu awet — satu kalimat saja per iklan.
+
+Kalau ada satu iklan gambar yang menurutmu paling layak ditiru untuk
+Kauniyah, tandai dengan bintang di catatanmu. Itu jadi bahan iterasi
+Ad 3 (statis) di evaluasi hari ke-3.
